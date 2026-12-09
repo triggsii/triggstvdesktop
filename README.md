@@ -1,1 +1,4 @@
-# triggstvdesktop
+# TRIGGS TV Desktop v1.0 — preview source
+Create a separate private GitHub repository, upload all files including .github/workflows/build.yml, open Actions and run Build TRIGGS TV Desktop. Download the artifact, extract the entire folder, run TRIGGS-TV.exe. Windows 10/11 x64 with Microsoft Edge WebView2 Runtime required. No Python, FFmpeg or Netlify. Alternatively run the publish command in the workflow on Windows with .NET 8 SDK.
+
+Native VLC playback opens an owned separate window. Catalog requests originate on the local PC, not a relay. Existing Web v3.3 catalog and IndexedDB persistence retained; provider credentials and stream URLs remain in local WebView2 storage, not encrypted. Use a private Windows account. Enter HTTPS provider URL when supported. Multiscreen, browser conversion, recording, offline downloads, resume and EPG are not validated or implemented as native features. One native stream at a time. Test a known working live channel, movie, series and restart persistence. This is source, not a compiled or tested Windows executable. GitHub Actions usage limits may apply.

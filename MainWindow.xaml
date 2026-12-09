@@ -1,0 +1,1 @@
+<Window x:Class="Triggs.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:wv="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf" Title="TRIGGS TV Desktop — Created by TriggsTech" Width="1250" Height="850" Background="#111111"><wv:WebView2 x:Name="Browser"/></Window>
